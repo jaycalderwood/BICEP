@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "name": { "value": "agw-bluegreen" },
+    "vnetName": { "value": "vnet-biceplib" },
+    "subnetName": { "value": "default" },
+    "hostBlue": { "value": "blue.example.com" },
+    "hostGreen": { "value": "green.example.com" },
+    "kvSecretIdBlue": { "value": "https://<kv>.vault.azure.net/secrets/blue/xxxx" },
+    "kvSecretIdGreen": { "value": "https://<kv>.vault.azure.net/secrets/green/yyyy" },
+    "blueBackendIps": { "value": ["10.20.1.10","10.20.1.11"] },
+    "greenBackendIps": { "value": ["10.20.2.10","10.20.2.11"] }
+  }
+}

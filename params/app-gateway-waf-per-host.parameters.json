@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "name": { "value": "agw-per-host" },
+    "vnetName": { "value": "vnet-biceplib" },
+    "subnetName": { "value": "default" },
+    "hosts": { "value": [
+      { "host": "blue.example.com", "kvSecretId": "https://<kv>.vault.azure.net/secrets/blue/xxxx", "mode": "Prevention" },
+      { "host": "green.example.com", "kvSecretId": "https://<kv>.vault.azure.net/secrets/green/yyyy", "mode": "Detection" }
+    ]}
+  }
+}

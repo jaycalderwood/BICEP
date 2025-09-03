@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "subnetId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Network/virtualNetworks/<vnet>/subnets/<subnet>" },
+    "vnetId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Network/virtualNetworks/<vnet>" },
+    "keyVaultId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.KeyVault/vaults/<kv>" },
+    "storageAccountId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Storage/storageAccounts/<sa>" },
+    "sqlServerId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Sql/servers/<sql>" },
+    "appServiceId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Web/sites/<site>" }
+  }
+}

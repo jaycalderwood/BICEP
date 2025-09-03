@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "name": { "value": "agw-sni-mtls" },
+    "vnetName": { "value": "vnet-biceplib" },
+    "subnetName": { "value": "default" },
+    "kvSecretIds": { "value": ["https://<kv>.vault.azure.net/secrets/site1/xxxx","https://<kv>.vault.azure.net/secrets/site2/yyyy"] },
+    "hostnames": { "value": ["site1.example.com","site2.example.com"] },
+    "trustedRootCerts": { "value": ["<base64-root-1>","<base64-root-2>"] },
+    "backendAddress": { "value": "10.20.1.10" }
+  }
+}

@@ -1,0 +1,23 @@
+name: Bicep-CI
+
+on:
+  push:
+    paths:
+      - 'templates/**.bicep'
+      - '.github/workflows/ci.yml'
+  pull_request:
+    paths:
+      - 'templates/**.bicep'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Azure CLI + Bicep
+        run: |
+          curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
+          az bicep install
+      - name: Build all bicep files
+        run: |
+          find templates -name '*.bicep' -print0 | xargs -0 -I {} bash -c 'echo "::group::Building {}"; az bicep build --file {}; echo "::endgroup::"'

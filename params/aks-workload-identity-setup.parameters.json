@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "uamiName": { "value": "uami-aks-wi" },
+    "targetResourceId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Storage/storageAccounts/<sa>" },
+    "aksOidcIssuerUrl": { "value": "https://eastus.oic.prod-aks.azure.com/<cluster-guid>" },
+    "k8sNamespace": { "value": "default" },
+    "k8sServiceAccount": { "value": "workload-identity-sa" }
+  }
+}

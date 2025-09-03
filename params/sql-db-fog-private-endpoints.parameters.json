@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "primaryServerName": { "value": "sql-primary" },
+    "secondaryServerId": { "value": "/subscriptions/<sub>/resourceGroups/<rg2>/providers/Microsoft.Sql/servers/sql-secondary" },
+    "dbName": { "value": "appdb" },
+    "subnetId": { "value": "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Network/virtualNetworks/<vnet>/subnets/<subnet>" }
+  }
+}

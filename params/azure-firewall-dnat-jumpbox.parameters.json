@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "firewallPolicyName": { "value": "afw-policy" },
+    "publicIp": { "value": "20.30.40.50" },
+    "jumpboxPrivateIp": { "value": "10.20.1.10" },
+    "destPorts": { "value": ["22"] }
+  }
+}

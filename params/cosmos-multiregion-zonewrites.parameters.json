@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "accountName": { "value": "cosmos-multi-biceplib" },
+    "locations": { "value": [
+      { "name": "eastus", "priority": 0, "isZoneRedundant": true },
+      { "name": "westus2", "priority": 1, "isZoneRedundant": true }
+    ] },
+    "consistency": { "value": "Session" }
+  }
+}

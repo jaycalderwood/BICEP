@@ -1,0 +1,1 @@
+{"$schema":"https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#","contentVersion":"1.0.0.0","parameters":{"name":{"value":"vnet-biceplib"},"addressPrefixes":{"value":["10.20.0.0/16"]},"subnets":{"value":[{"name":"default","addressPrefix":"10.20.1.0/24"},{"name":"AzureFirewallSubnet","addressPrefix":"10.20.100.0/26"}]}}}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "name": { "value": "lbint-advanced" },
+    "vnetName": { "value": "vnet-biceplib" },
+    "subnetName": { "value": "default" },
+    "backendPools": { "value": ["web","api"] },
+    "natRules": { "value": [
+      { "name":"ssh1","frontendPort":50001,"backendPort":22,"protocol":"Tcp" },
+      { "name":"ssh2","frontendPort":50002,"backendPort":22,"protocol":"Tcp" }
+    ]}
+  }
+}

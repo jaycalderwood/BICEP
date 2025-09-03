@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "name": { "value": "sqlmi-biceplib" },
+    "adminPassword": { "value": "ChangeMeeeeee!12345" },
+    "vnetName": { "value": "vnet-biceplib" },
+    "subnetName": { "value": "mi-subnet" },
+    "aadAdminLogin": { "value": "AzureAD Admin" },
+    "aadAdminSid": { "value": "<GUID>" }
+  }
+}
